@@ -1,0 +1,6 @@
+Metric,Mean (Disease),Mean (No Disease),Median (Disease),Median (No Disease)
+age,52.59,56.6,52.0,58.0
+trestbps,129.25,134.4,130.0,130.0
+chol,242.64,251.09,234.5,249.0
+thalach,158.38,139.1,161.0,142.0
+oldpeak,0.59,1.59,0.2,1.4
